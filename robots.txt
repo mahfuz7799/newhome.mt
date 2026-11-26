@@ -6,4 +6,11 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
+# Anthropic's search and user-request crawlers, used for Claude answers.
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 Sitemap: https://newhome.mt/sitemap.xml
