@@ -9,7 +9,7 @@ const PROJECTS = [
     cover: "images/sangwann-cover.jpg",
     coverNote: "Proposed facade: illustrative render",
     summary:
-      "Freehold 1, 2 and 3-bedroom apartments and penthouses from €270,000, sold direct from the developer.",
+      "Freehold 1, 2 and 3-bedroom apartments and penthouses from €285,000, sold direct from the developer.",
     overview:
       "Freehold homes on the corner of Triq San Mikiel and Triq San Pawl, with a choice of layouts and outdoor spaces. Sold finished, excluding bathrooms and internal doors. Target dates supplied by the developer: construction January 2027, finishes May 2027.",
     beforeTitle: "Current construction phase",
@@ -53,7 +53,7 @@ const PROJECTS = [
       ],
     ],
     notes: [
-      "Available: Flat 6 (1 bedroom) €270,000 · Flat 7 (1 bedroom + optional study) €320,000 · Flat 5 (2 bedrooms) €355,000 · Penthouse 10 (2-bedroom duplex) €400,000 · Flat 9 (3 bedrooms) €440,000 · Penthouse 11 (3 bedrooms) €460,000",
+      "Available: Flat 6 (1 bedroom) €285,000 · Flat 7 (1 bedroom + optional study) €350,000 · Flat 5 (2 bedrooms) €385,000 · Penthouse 10 (2-bedroom duplex) €435,000 · Flat 9 (3 bedrooms) €450,000 · Penthouse 11 (3 bedrooms) €490,000",
       "Freehold, with lift access from the ground floor, an intercom system and double-glazed apertures",
       "Sold finished, excluding bathrooms and internal doors",
       "Furniture and decorative items shown in the layouts are illustrative and not part of the sale",
