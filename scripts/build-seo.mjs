@@ -7,6 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 import { fileURLToPath } from "node:url";
+import { loadArticles } from "./blog-content.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://newhome.mt";
@@ -154,8 +155,13 @@ dev = replaceBetween(dev, "<!--cards:start-->", "<!--cards:end-->", cardsHtml);
 fs.writeFileSync(devPath, dev);
 
 // ----- sitemap.xml and robots.txt -----
-const staticPages = ["/", "/developments", "/about", "/contact", "/privacy"];
-const urls = [...staticPages.map((u) => `${SITE}${u}`), ...PROJECTS.map(projectUrl)];
+const staticPages = ["/", "/developments", "/blog", "/about", "/contact", "/privacy"];
+const articles = loadArticles();
+const urls = [
+  ...staticPages.map((u) => `${SITE}${u}`),
+  ...PROJECTS.map(projectUrl),
+  ...articles.map((a) => `${SITE}/blog/${a.slug}`),
+];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${u}</loc><lastmod>${TODAY}</lastmod></url>`).join("\n")}
@@ -163,12 +169,20 @@ ${urls.map((u) => `  <url><loc>${u}</loc><lastmod>${TODAY}</lastmod></url>`).joi
 `;
 fs.writeFileSync(path.join(root, "sitemap.xml"), sitemap);
 
-const robots = `# Search and AI search crawlers may read the whole site.
+const robots = `# Search and AI search crawlers may read the whole site, except the content admin.
 User-agent: *
 Allow: /
+Disallow: /admin/
 
 # OpenAI's search crawler, used for ChatGPT search answers.
 User-agent: OAI-SearchBot
+Allow: /
+
+# Anthropic's search and user-request crawlers, used for Claude answers.
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
 Allow: /
 
 Sitemap: ${SITE}/sitemap.xml

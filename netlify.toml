@@ -1,5 +1,7 @@
-
-
+[build]
+  # Regenerates the Insights pages from content/blog and the project pages from js/projects.js.
+  command = "node scripts/build-blog.mjs && node scripts/build-seo.mjs"
+  publish = "."
 
 [[redirects]]
   from = "/index.html"

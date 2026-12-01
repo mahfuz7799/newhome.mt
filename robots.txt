@@ -1,6 +1,7 @@
-# Search and AI search crawlers may read the whole site.
+# Search and AI search crawlers may read the whole site, except the content admin.
 User-agent: *
 Allow: /
+Disallow: /admin/
 
 # OpenAI's search crawler, used for ChatGPT search answers.
 User-agent: OAI-SearchBot

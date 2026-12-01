@@ -1,0 +1,53 @@
+# Decap CMS configuration for the NewHome Insights (blog) section.
+# Editors sign in at /admin. Saving commits the change to GitHub, and Netlify rebuilds the site.
+# Changes go live after the Netlify deploy finishes (usually under a minute).
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/blog"
+public_folder: "/images/blog"
+
+locale: "en"
+
+collections:
+  - name: "insights"
+    label: "Insights articles"
+    label_singular: "Article"
+    folder: "content/blog"
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    identifier_field: "title"
+    summary: "{{title}} | {{category}} | {{publishDate}}"
+    sortable_fields: ["publishDate", "title"]
+    fields:
+      - { label: "Title", name: "title", widget: "string", hint: "The main heading of the article." }
+      - { label: "URL slug", name: "slug", widget: "string", pattern: ['^[a-z0-9-]+$', "Use lowercase letters, numbers and hyphens only"], hint: "Becomes the web address, e.g. how-to-buy-property-in-malta. Do not change it after publishing." }
+      - { label: "Draft (hide from the website)", name: "draft", widget: "boolean", default: true, hint: "Keep this on while writing. Switch it off to publish. Switch it on again to unpublish." }
+      - { label: "Show as the featured article on /blog", name: "featured", widget: "boolean", default: false, hint: "Only one article should be featured. The newest article is used if none is." }
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options: ["Buying Property", "Property Development", "Property Investment", "Property Advice", "EPCs & Engineering", "Malta Property Market", "Projects & Case Studies"]
+      - { label: "Short description", name: "description", widget: "text", hint: "One or two sentences shown on the article cards and under the title." }
+      - { label: "Author", name: "author", widget: "string", default: "NewHome Developments" }
+      - { label: "Publication date", name: "publishDate", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Updated date", name: "updatedDate", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", required: false, hint: "Set this when you make a meaningful update to an article." }
+      - { label: "Featured image", name: "image", widget: "image", required: false, hint: "Uploaded to the site automatically. Landscape photos work best." }
+      - { label: "Image description (alt text)", name: "imageAlt", widget: "string", hint: "Describe the picture for people who cannot see it." }
+      - { label: "SEO title (optional)", name: "seoTitle", widget: "string", required: false, hint: "Shown in Google results. Leave blank to use the title." }
+      - { label: "Meta description (optional)", name: "metaDescription", widget: "text", required: false, hint: "Shown in Google results, about 150 to 160 characters. Leave blank to use the short description." }
+      - { label: "Contextual call to action (text, optional)", name: "ctaText", widget: "string", required: false, hint: "A short prompt shown within the article, e.g. Need an EPC? Learn about our services." }
+      - { label: "Contextual call to action (link, optional)", name: "ctaLink", widget: "string", required: false, default: "/contact", hint: "Where the button goes, e.g. /contact or /developments." }
+      - label: "Frequently asked questions (optional)"
+        name: "faqs"
+        widget: "list"
+        required: false
+        summary: "{{fields.question}}"
+        fields:
+          - { label: "Question", name: "question", widget: "string" }
+          - { label: "Answer", name: "answer", widget: "text" }
+      - { label: "Article", name: "body", widget: "markdown", hint: "Use Heading 2 for main sections and Heading 3 for sub-sections. The table of contents is created from the Heading 2 sections." }
