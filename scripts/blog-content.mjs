@@ -11,13 +11,7 @@ export const NAME = "NewHome Developments";
 export const DEFAULT_IMAGE = "images/home-hero.jpg";
 
 export const CATEGORIES = [
-  "Buying Property",
-  "Property Development",
-  "Property Investment",
-  "Property Advice",
   "EPCs & Engineering",
-  "Malta Property Market",
-  "Projects & Case Studies",
 ];
 
 export const esc = (s = "") =>
