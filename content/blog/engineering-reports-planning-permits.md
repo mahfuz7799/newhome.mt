@@ -10,8 +10,8 @@ publishDate: "2026-12-03"
 updatedDate: "2026-12-03"
 featured: false
 draft: false
-image: "images/home-hero.jpg"
-imageAlt: "A residential development in Malta"
+image: "images/blog/engineering-reports-hero.jpg"
+imageAlt: "Fire safety, electrical load, ventilation and vibration reports on a building plan"
 ctaText: "Has the Planning Authority asked for an engineering report? Call 9999 2244 for a quote."
 ctaLink: "tel:+35699992244"
 faqs:

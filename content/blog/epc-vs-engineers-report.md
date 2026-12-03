@@ -10,8 +10,8 @@ publishDate: "2026-12-03"
 updatedDate: "2026-12-03"
 featured: false
 draft: false
-image: "images/home-hero.jpg"
-imageAlt: "A residential development in Malta"
+image: "images/blog/epc-hero.jpg"
+imageAlt: "EPC energy rating label beside a Maltese residential building"
 ctaText: "Call 9999 2244 for a quote or help identifying which document you need."
 ctaLink: "tel:+35699992244"
 faqs:
