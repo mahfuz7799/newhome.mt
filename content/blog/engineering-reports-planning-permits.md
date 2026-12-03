@@ -22,7 +22,7 @@ faqs:
   - question: "Do I need a compliance certificate before I get a new electricity or water supply?"
     answer: "For new development covered by article 102 of the Development Planning Act, the compliance certificate is required before a new water or electricity supply can be provided. Confirm the position for your own project with your architect."
   - question: "How quickly can an engineering report be prepared?"
-    answer: "NewHome typically delivers reports within a few days of confirmation. Have your PA application number, the request or Decision Notice and the relevant drawings ready when you call."
+    answer: "Call 9999 2244 for a quote and an estimate of turnaround. Have your PA application number, the request or Decision Notice and the relevant drawings ready when you call."
 ---
 
 ## When the Planning Authority asks for an engineering report
