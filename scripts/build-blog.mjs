@@ -52,6 +52,7 @@ ${extraMeta}${ld.length ? ldScripts(ld) + "\n" : ""}    <link rel="icon" href="/
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Newsreader:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/css/style.css" />
+  <script src="https://analytics.ahrefs.com/analytics.js" data-key="HlKwUH1SrsdxtrHb0aKqfQ" async></script>
   </head>
   <body>
     <header></header>
