@@ -12,6 +12,7 @@ export const DEFAULT_IMAGE = "images/home-hero.jpg";
 
 export const CATEGORIES = [
   "EPCs & Engineering",
+  "Buying Guides",
 ];
 
 export const esc = (s = "") =>
