@@ -10,7 +10,8 @@ publishDate: "2026-12-14"
 updatedDate: "2026-12-14"
 featured: false
 draft: false
-imageAlt: "A buyer reviewing property documents before signing"
+image: "images/hadrian-cover.jpg"
+imageAlt: "The renovated Hadrian Flats block in San Ġwann, Malta"
 ctaText: "See our Hadrian Flats project"
 ctaLink: "/developments/hadrian-flats"
 ---
