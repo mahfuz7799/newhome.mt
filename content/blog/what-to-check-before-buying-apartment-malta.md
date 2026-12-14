@@ -51,5 +51,3 @@ Ask for a full list of costs on top of the price, including government duties an
 ## Final word
 
 Take your time, take the documents to a notary or lawyer, and don't sign until you understand each one.
-
-*This article is general information, not legal or financial advice.*
